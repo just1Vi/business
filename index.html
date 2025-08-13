@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Новости и советы для индивидуальных предпринимателей и малого бизнеса.">
+  <title>ИП.Бизнес — Новости и советы</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="./" class="logo">ИП.Бизнес</a>
+      <nav class="categories" aria-label="Фильтр по категориям">
+        <button class="chip chip--active" data-category="all" type="button">Все</button>
+        <div id="category-filters"></div>
+      </nav>
+    </div>
+  </header>
+  <main class="container">
+    <section class="layout">
+      <div>
+        <div id="news-grid" class="news-grid" aria-live="polite"></div>
+        <div id="empty-state" class="empty-state" hidden>По вашему фильтру материалов не найдено.</div>
+      </div>
+      <aside class="sidebar">
+        <a class="banner banner--vertical" href="https://alfabank.ru/?utm_source=ref&utm_medium=banner&utm_campaign=ip-biz&banner=vertical" target="_blank" rel="noopener noreferrer" aria-label="Реклама: Альфа-Банк">
+          <span class="banner__label">Реклама — Альфа-Банк</span>
+        </a>
+      </aside>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>&copy; <span id="year"></span> ИП.Бизнес</div>
+        <div>Материалы готовы к размещению на GitHub Pages</div>
+      </div>
+    </div>
+  </footer>
+  <script src="scripts/main.js" defer></script>
+</body>
+</html>
